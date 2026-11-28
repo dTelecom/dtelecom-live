@@ -15,7 +15,9 @@ to [dtelecom-meet](https://github.com/dTelecom/dtelecom-meet).
 
 ## Join on iOS or Android
 
-In the web app, open **Invite**. Scan its QR code with the [React Native example app](https://github.com/dTelecom/client-sdk-react-native/tree/dtelecom-m150/example) or paste the copied invite link, enter your name and tap **Join room**. The viewer invite lets you watch the host’s camera or shared desktop, hear the stream and use chat. [React Native SDK](https://www.npmjs.com/package/@dtelecom/react-native)
+Choose a Rooms example for your app: [iOS (Swift)](https://github.com/dTelecom/client-sdk-ios/tree/1.0.0/Examples/Rooms) · [Android (Kotlin)](https://github.com/dTelecom/client-sdk-android/tree/1.0.0/examples/rooms) · [React Native](https://github.com/dTelecom/client-sdk-react-native/tree/v2.1.0/example)
+
+In the web app, open **Invite**. Scan the QR code on a supported device or paste the invitation link into Rooms, enter your name, and tap **Join room**. A viewer invitation lets you watch and chat. To broadcast from your phone, open **Show host QR** in the web host controls and use the signed host invitation.
 
 ## Deploy to Vercel
 
