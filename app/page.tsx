@@ -1,5 +1,6 @@
 "use client";
 
+import { ExampleLinks } from "@/components/ExampleLinks";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { createRoom } from "@/lib/api";
@@ -74,6 +75,7 @@ export default function Home() {
         <p className="mt-4 text-center text-xs text-neutral-500">
           Viewers join through the invite link you share once you&apos;re live.
         </p>
+        <ExampleLinks />
       </div>
     </main>
   );

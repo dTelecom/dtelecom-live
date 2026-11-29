@@ -8,7 +8,7 @@ and invites viewers. **Viewers** can only watch, listen, and chat — they canno
 publish audio or video. The host/viewer split is enforced by the SFU through
 signed access tokens, not just the UI.
 
-Think Twitch/YouTube Live, but decentralized and self-hostable. Sibling project
+Deploy this web app on your own host. dTelecom operates the media nodes that carry each stream. Sibling project
 to [dtelecom-meet](https://github.com/dTelecom/dtelecom-meet).
 
 **[Live Demo](https://dtelecom-live.vercel.app/)** | **[Documentation](https://docs.dtelecom.org)** | **[LLM Resources](https://docs.dtelecom.org/reference/llm-resources/)**

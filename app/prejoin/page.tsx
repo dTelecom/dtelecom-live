@@ -1,5 +1,6 @@
 "use client";
 
+import { ExampleLinks } from "@/components/ExampleLinks";
 import { PreJoin } from "@dtelecom/components-react";
 import type { JoinResponse } from "@/lib/types";
 import type { LocalUserChoices } from "@dtelecom/components-react";
@@ -101,6 +102,7 @@ function HostPreJoin({
           joinLabel={loading ? "Starting..." : "Go Live"}
         />
       </div>
+      <ExampleLinks />
     </div>
   );
 }
@@ -187,6 +189,7 @@ function ViewerJoin({
         >
           {loading ? "Joining..." : "Watch stream"}
         </button>
+        <ExampleLinks />
       </div>
     </div>
   );
